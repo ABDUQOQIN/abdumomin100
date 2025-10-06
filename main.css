@@ -1,0 +1,32 @@
+.ota{
+    width: 700px;
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+th{
+    border: 1px solid rgb(255, 255, 255);
+}
+tr{
+    color: white;
+
+}
+.a{
+    background-color: red;
+
+}
+.s{
+    background-color: blue;
+}
+.z{
+    background-color: green;
+}
+.x{
+    background-color: yellow;
+}
+.d{
+    background-color: black;
+}
+.b{
+    background-color: blueviolet;
+}
